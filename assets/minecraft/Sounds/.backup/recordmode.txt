@@ -1,0 +1,3 @@
+/storage/emulated/0/Sounds/1.m4a;5;0;/storage/emulated/0/Sounds/.vtdata/1_angle;0;/storage/emulated/0/Sounds/.vtdata/1_text;0;
+/storage/emulated/0/Sounds/2.m4a;5;0;/storage/emulated/0/Sounds/.vtdata/2_angle;0;/storage/emulated/0/Sounds/.vtdata/2_text;0;
+/storage/emulated/0/Sounds/3.m4a;5;0;/storage/emulated/0/Sounds/.vtdata/3_angle;0;/storage/emulated/0/Sounds/.vtdata/3_text;0;
